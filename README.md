@@ -1,6 +1,6 @@
 # Oi, eu sou o Junior 👋
 
-Sou desenvolvedor front-end júnior em busca da minha primeira oportunidade em tecnologia. Fui sargento do Exército por oito anos, empreendi e trabalhei como corretor de imóveis. Hoje também trabalho como motorista de aplicativo.
+Sou desenvolvedor de software na [Bucard Code](https://www.linkedin.com/company/bucard-code/). Antes da tecnologia, fui sargento do Exército por oito anos, empreendi e trabalhei como corretor de imóveis.
 
 Crio aplicações para problemas que conheço de perto, como acompanhar o lucro das corridas e organizar o atendimento a clientes.
 
@@ -18,8 +18,8 @@ Crio aplicações para problemas que conheço de perto, como acompanhar o lucro 
 
 ## Tecnologias
 
-- **Uso no dia a dia:** HTML, CSS, JavaScript, Git e GitHub.
-- **Em estudo:** React, TypeScript, Node.js e SQL.
+- **Uso no dia a dia:** HTML, CSS, JavaScript, TypeScript, Node.js, Vite, Git e GitHub.
+- **Em estudo:** React, Python e SQL.
 - **Já usei em projetos com apoio de IA:** React Native, Expo, Supabase, Python, Django, PostgreSQL, Docker e GitHub Actions.
 
 ## Como eu trabalho
