@@ -18,9 +18,9 @@ Crio aplicações para problemas que conheço de perto, como acompanhar o lucro 
 
 ## Tecnologias
 
-- **Uso no dia a dia:** HTML, CSS, JavaScript, TypeScript, Node.js, Vite, Git e GitHub.
-- **Em estudo:** React, Python e SQL.
-- **Já usei em projetos com apoio de IA:** React Native, Expo, Tailwind, Supabase, Cloudflare Pages, Python, Django, PostgreSQL, Docker e GitHub Actions.
+- **Uso no dia a dia:** HTML, CSS, JavaScript, TypeScript, React, Tailwind, Node.js, Vite, Git e GitHub.
+- **Em estudo:** Python e SQL.
+- **Já usei em projetos com apoio de IA:** React Native, Expo, Supabase, Cloudflare Pages, Python, Django, PostgreSQL, Docker e GitHub Actions.
 
 ## Como eu trabalho
 
