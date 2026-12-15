@@ -36,7 +36,16 @@ App Android para famílias de crianças autistas, usado todos os dias por uma fa
 - Funciona sem internet, transcreve notas de voz e separa os dados de cada família no Supabase (RLS).
 - 40 pull requests e cerca de 90 testes manuais no celular, seguindo um roteiro escrito.
 
-Código privado.
+Código privado. As imagens abaixo usam dados inventados e foram tiradas da versão web do app, no tamanho de tela de um celular. A foto da criança foi gerada por IA.
+
+<p>
+  <img src="imagens/meutea-hoje.png" alt="Tela inicial do MeuTEA com a foto da criança, o botão de nota de voz, o próximo compromisso e os remédios do dia" width="32%">
+  <img src="imagens/meutea-remedios.png" alt="Tela de remédios do MeuTEA com os horários do dia, quem deu cada dose e o aviso de estoque acabando" width="32%">
+  <img src="imagens/meutea-diario.png" alt="Diário do MeuTEA com categorias como humor, sono e alimentação e as anotações do dia" width="32%">
+  <img src="imagens/meutea-agenda.png" alt="Agenda do MeuTEA com as terapias semanais dos próximos 30 dias" width="32%">
+  <img src="imagens/meutea-consulta.png" alt="Tela da consulta do MeuTEA com as perguntas para a fonoaudióloga, uma gravação e o resumo do diário" width="32%">
+  <img src="imagens/meutea-emergencia.png" alt="Cartão de emergência do MeuTEA com foto, forma de comunicação, carteirinha do plano e alergias" width="32%">
+</p>
 
 ### Apocalipse
 
