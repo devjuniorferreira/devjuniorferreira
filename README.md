@@ -1,27 +1,64 @@
 # Oi, eu sou o Junior 👋
 
-Sou desenvolvedor de software na [Bucard Code](https://www.linkedin.com/company/bucard-code/). Antes da tecnologia, fui sargento do Exército por oito anos, empreendi e trabalhei como corretor de imóveis.
+Desenvolvedor Front-End Júnior com React, TypeScript e JavaScript. Hoje sou freelancer na [Bucard Code](https://www.linkedin.com/company/bucard-code/), na manutenção de sistemas de clientes. Antes disso, passei 8 anos no Exército, de soldado a sargento, tive uma franquia de sorveteria e trabalhei como corretor de imóveis, que foi onde comecei a programar.
 
-Crio aplicações para problemas que conheço de perto, como acompanhar o lucro das corridas e organizar o atendimento a clientes.
+Crio sistemas para problemas que conheço de perto: as finanças de uma agência, a rotina de uma família e o atendimento a clientes de corretagem.
 
-📍 Rio de Janeiro, RJ · [LinkedIn](https://www.linkedin.com/in/devjuniorferreira)
+📍 Niterói, RJ · Presencial, híbrido ou remoto · [LinkedIn](https://www.linkedin.com/in/devjuniorferreira)
 
 ## Projetos
 
-| Projeto | O que faz | Links |
-| --- | --- | --- |
-| **Overflow Finance** | Sistema interno de gestão financeira, tarefas e agenda por marca, com login e acesso separado por usuário. Feito com React, Vite, Tailwind e Supabase. | Código privado |
-| **Caixa do Motorista** | App web para registrar ganhos e gastos e calcular quanto sobra depois das despesas. Os dados ficam no navegador. | [Abrir](https://devjuniorferreira.github.io/caixa-do-motorista/) · [Código](https://github.com/devjuniorferreira/caixa-do-motorista) |
-| **Apocalipse** | Jogo de navegador em pixel art com dez fases e testes automatizados da lógica em JavaScript. | [Jogar](https://devjuniorferreira.github.io/apocalipse/) · [Código](https://github.com/devjuniorferreira/apocalipse) |
-| **Zoniar** | CRM web para corretores de imóveis, com funil de vendas e acompanhamento de contatos. | [Site](https://zoniar.onrender.com/) · Código privado |
-| **MeuTEA** | App Android para famílias de crianças autistas organizarem consultas, exames, medicamentos e a rotina. | Código privado |
+### Overflow Finance
+
+Sistema web de gestão financeira usado no dia a dia pelas sócias de uma agência: contratos, lançamentos, fluxo de caixa, DRE, tarefas em kanban e agenda. Funciona no computador e no celular.
+
+- React, TypeScript, Vite e Tailwind, com TanStack Query, React Router e gráficos com Recharts.
+- Supabase com PostgreSQL, login por convite, regras de acesso (RLS) e atualização em tempo real.
+- Cálculos em centavos inteiros, cobertos por 35 testes com Vitest.
+- Checagem de tipos, testes e build antes de cada deploy automático na Cloudflare.
+
+Código privado. As imagens abaixo usam dados inventados.
+
+<p>
+  <img src="imagens/overflow-dashboard.png" alt="Dashboard do Overflow Finance com entradas, gastos, saldo, receita recorrente e limite do MEI" width="49%">
+  <img src="imagens/overflow-fluxo-de-caixa.png" alt="Gráficos do Overflow Finance: entradas e saídas por mês, fluxo de caixa projetado e entradas por marca" width="49%">
+  <img src="imagens/overflow-lancamentos.png" alt="Tela de lançamentos a receber do Overflow Finance, com status atrasado, vence hoje e a vencer" width="49%">
+  <img src="imagens/overflow-dre.png" alt="Demonstrativo de resultado (DRE) do Overflow Finance" width="49%">
+  <img src="imagens/overflow-kanban.png" alt="Quadro kanban de tarefas do Overflow Finance" width="49%">
+  <img src="imagens/overflow-celular.png" alt="Quadro de tarefas do Overflow Finance aberto no celular, com a barra de navegação embaixo" width="17%">
+</p>
+
+### MeuTEA
+
+App Android para famílias de crianças autistas, usado todos os dias por uma família desde outubro de 2026: remédios com lembretes, diário, consultas, vacinas e cartão de emergência.
+
+- React Native, Expo e TypeScript.
+- Funciona sem internet, transcreve notas de voz e separa os dados de cada família no Supabase (RLS).
+- 40 pull requests e cerca de 90 testes manuais no celular, seguindo um roteiro escrito.
+
+Código privado.
+
+### Apocalipse
+
+Jogo de navegador em pixel art com 10 fases, feito em JavaScript puro, para computador e celular (teclado e toque). A lógica do jogo fica separada do desenho na tela e é testada sem navegador, com 31 testes no test runner do Node.
+
+[Jogar](https://devjuniorferreira.github.io/apocalipse/) · [Código](https://github.com/devjuniorferreira/apocalipse)
+
+### Zoniar
+
+CRM web para corretores de imóveis, com funil de vendas e acompanhamento de contatos. Feito em Python, Django e PostgreSQL na época em que eu trabalhava como corretor.
+
+[Site](https://zoniar.onrender.com/) · Código privado
 
 ## Tecnologias
 
-- **Uso no dia a dia:** HTML, CSS, JavaScript, TypeScript, React, Tailwind, Node.js, Vite, Git e GitHub.
-- **Em estudo:** Python e SQL.
-- **Já usei em projetos com apoio de IA:** React Native, Expo, Supabase, Cloudflare Pages, Python, Django, PostgreSQL, Docker e GitHub Actions.
+- **Linguagens:** JavaScript, TypeScript, HTML e CSS
+- **Front-end:** React, React Native, Expo, Tailwind CSS, TanStack Query, React Router e Next.js (básico)
+- **Back-end e dados:** Supabase, PostgreSQL, APIs REST e Node.js (básico)
+- **Testes e ferramentas:** Vitest, Git e GitHub, Vite e Cloudflare
+- **Metodologias ágeis:** Kanban, com Trello, Jira, Linear e Monday
+- **Ferramentas de IA para desenvolvimento:** Claude Code e Cursor
 
 ## Como eu trabalho
 
-Planejo as funcionalidades antes de implementar e uso branches e pull requests para revisar as mudanças. Uso assistentes de IA no desenvolvimento e aprofundo meu conhecimento lendo o código e validando os fluxos. Testo as aplicações no celular e uso dados fictícios nas demonstrações públicas.
+Planejo as funcionalidades antes de implementar e uso branches e pull requests para revisar as mudanças. Testo as aplicações no celular e uso dados fictícios nas demonstrações públicas.
