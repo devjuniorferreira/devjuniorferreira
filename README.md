@@ -64,6 +64,23 @@ RPG 3D para navegador, em desenvolvimento. Um guerreiro sobrevive a um naufrági
   <img src="imagens/juramento-celular.png" alt="O jogo num celular em pé, com o joystick embaixo à esquerda e o botão de interagir" width="13%">
 </p>
 
+### Site da NLC Assessoria de Comunicação
+
+Site institucional de uma agência de comunicação e marketing, no ar com domínio próprio: apresentação da equipe, soluções, planos com preço, serviços avulsos, dúvidas frequentes e contato pelo WhatsApp.
+
+- HTML, CSS e JavaScript puro, sem framework. Responsivo, com menu próprio para o celular e animações de entrada e de rolagem.
+- Fotos em WebP, dados estruturados para o Google, sitemap e imagem de compartilhamento para as redes sociais.
+- Ao imprimir ou salvar em PDF, a página vira uma proposta em folha A4.
+- Publicado na Cloudflare, com 13 pull requests de melhorias.
+
+[Site](https://nlccomunicacao.com.br/) · [Código](https://github.com/devjuniorferreira/nlc)
+
+<p>
+  <img src="imagens/nlc-computador.png" alt="Página inicial do site da NLC no computador, com o título, o botão de contato e as fotos das duas sócias" width="49%">
+  <img src="imagens/nlc-celular.png" alt="A mesma página inicial no celular, com o botão do menu no canto de cima" width="15%">
+  <img src="imagens/nlc-celular-menu.png" alt="Menu do site aberto no celular, com as seções e os botões de WhatsApp de cada sócia" width="15%">
+</p>
+
 ### Apocalipse
 
 Jogo de navegador em pixel art com 10 fases, feito em JavaScript puro, para computador e celular (teclado e toque). A lógica do jogo fica separada do desenho na tela e é testada sem navegador, com 31 testes no test runner do Node.
