@@ -72,7 +72,7 @@ Jogo de navegador em pixel art com 10 fases, feito em JavaScript puro, para comp
 
 ### Caixa do Motorista
 
-App web para motoristas de aplicativo controlarem ganhos, gastos e lucro: lançamentos por categoria, resumo do período, lucro por hora, por quilômetro e por litro, metas e lembretes de manutenção. Funciona no navegador do celular e pode ser instalado na tela inicial.
+App web que criei para amigos que são motoristas de Uber controlarem ganhos, gastos e lucro: lançamentos por categoria, resumo do período, lucro por hora, por quilômetro e por litro, metas e lembretes de manutenção. Funciona no navegador do celular e pode ser instalado na tela inicial.
 
 - HTML, CSS e JavaScript puro, sem framework. Instala como app e abre sem internet (PWA).
 - Os dados ficam só no celular de quem usa, sem conta e sem servidor, com backup em arquivo e lembrete semanal para fazer o backup.
