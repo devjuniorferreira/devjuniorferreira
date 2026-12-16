@@ -47,6 +47,23 @@ Código privado. As imagens abaixo usam dados inventados e foram tiradas da vers
   <img src="imagens/meutea-emergencia.png" alt="Cartão de emergência do MeuTEA com foto, forma de comunicação, carteirinha do plano e alergias" width="32%">
 </p>
 
+### Juramento de Ferro
+
+RPG 3D para navegador, em desenvolvimento. Um guerreiro sobrevive a um naufrágio e recomeça a vida numa ilha de pescadores: corta madeira, vende no mercado, conserta a cabana e contrata trabalhadores. Funciona no computador e no celular.
+
+- JavaScript puro com Three.js, com sombras, dia e noite e um cenário otimizado para rodar no celular.
+- Pode ser instalado como app e abre sem internet (PWA). A partida fica salva no navegador.
+- 26 testes de ponta a ponta com Playwright, que jogam no navegador e conferem o resultado.
+
+[Jogar](https://rpg-medieval.malaquias-bira.workers.dev/3d/) · Código privado
+
+<p>
+  <img src="imagens/juramento-vila.png" alt="Vila de pescadores do Juramento de Ferro em 3D, com casas de madeira, vendedores e o guerreiro no meio da rua" width="49%">
+  <img src="imagens/juramento-noite.png" alt="A mesma vila à noite, com as janelas acesas e a luz da lamparina em volta do guerreiro" width="49%">
+  <img src="imagens/juramento-mercado.png" alt="Janela do mercado com o retrato do mercador, os preços da madeira e um gráfico pequeno de cada preço" width="49%">
+  <img src="imagens/juramento-celular.png" alt="O jogo num celular em pé, com o joystick embaixo à esquerda e o botão de interagir" width="13%">
+</p>
+
 ### Apocalipse
 
 Jogo de navegador em pixel art com 10 fases, feito em JavaScript puro, para computador e celular (teclado e toque). A lógica do jogo fica separada do desenho na tela e é testada sem navegador, com 31 testes no test runner do Node.
